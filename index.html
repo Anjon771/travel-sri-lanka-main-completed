@@ -1,383 +1,60 @@
-<html>
-
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <title>Travel Sri Lanka</title>
-    <link rel="icon" type="image/x-icon" href="Assets/Favicon.png">
-    <link rel="stylesheet" href="CSS/boostrap/bootstrap.min.css">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous">
-    </script>
-    <link rel="stylesheet" href="CSS/Main.css">
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-countto/1.2.0/jquery.countTo.min.js"></script>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blue Train | The door stays open</title>
+<meta name="description" content="A Sri Lanka travel page where a blue train crosses the bridge from morning to night as you scroll.">
+<link rel="icon" href="img/palm.webp">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <div class="container-fluid">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">Blue Train</a>
+  <nav aria-label="Main"><a href="#make">The line</a><a href="#menu">Trips</a><a href="#about">Your seat</a><a href="#find">Tickets</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<div class="far"></div>
+  <h1><span><i>The door</i></span> <span><i>stays open</i></span></h1>
+  <div class="say"><p>Sri Lanka by slow train, with your feet outside and tea in the air.</p><a class="btn" href="#menu">See the trips</a></div>
+</div></section>
 
-        <div class="header">
-            <div class="wrap">
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><svg viewBox="0 0 600 600"><defs><clipPath id="f"><rect width="600" height="600" rx="22"/></clipPath></defs><g clip-path="url(#f)"><rect id="sky" width="600" height="600"/><circle id="sun" r="40"/><path d="M-20 330Q90 170 200 270T400 220T640 300V620H-20Z" fill="#6fae93"/><path d="M-20 420Q120 280 270 370T640 330V620H-20Z" fill="#3f8a6b"/><g id="train"><g transform="translate(0 0)"><rect width="112" height="52" rx="8" fill="#1666c0"/><rect y="34" width="112" height="7" fill="#ffd23f"/><rect x="10" y="10" width="17" height="18" rx="3" class="w"/><rect x="34" y="10" width="17" height="18" rx="3" class="w"/><rect x="58" y="10" width="17" height="18" rx="3" class="w"/><rect x="82" y="10" width="17" height="18" rx="3" class="w"/><circle cx="24" cy="54" r="8" fill="#14242e"/><circle cx="88" cy="54" r="8" fill="#14242e"/></g><g transform="translate(120 0)"><rect width="112" height="52" rx="8" fill="#1666c0"/><rect y="34" width="112" height="7" fill="#ffd23f"/><rect x="10" y="10" width="17" height="18" rx="3" class="w"/><rect x="34" y="10" width="17" height="18" rx="3" class="w"/><rect x="58" y="10" width="17" height="18" rx="3" class="w"/><rect x="82" y="10" width="17" height="18" rx="3" class="w"/><circle cx="24" cy="54" r="8" fill="#14242e"/><circle cx="88" cy="54" r="8" fill="#14242e"/></g><g transform="translate(240 0)"><rect width="112" height="52" rx="8" fill="#1666c0"/><rect y="34" width="112" height="7" fill="#ffd23f"/><rect x="10" y="10" width="17" height="18" rx="3" class="w"/><rect x="34" y="10" width="17" height="18" rx="3" class="w"/><rect x="58" y="10" width="17" height="18" rx="3" class="w"/><rect x="82" y="10" width="17" height="18" rx="3" class="w"/><circle cx="24" cy="54" r="8" fill="#14242e"/><circle cx="88" cy="54" r="8" fill="#14242e"/></g><g transform="translate(360 0)"><path d="M0 0h84q34 4 40 38v14H0Z" fill="#1666c0"/><path d="M0 34h122v7H0Z" fill="#ffd23f"/><path d="M60 10h26q18 2 22 18H60Z" class="w"/><rect x="12" y="10" width="34" height="18" rx="3" class="w"/><circle cx="24" cy="54" r="8" fill="#14242e"/><circle cx="96" cy="54" r="8" fill="#14242e"/></g></g>
+<mask id="holes"><rect width="640" height="640" fill="#fff"/><g fill="#000"><path d="M-40 640V392q0-32 32-32t32 32V640Z"/><path d="M36 640V392q0-32 32-32t32 32V640Z"/><path d="M112 640V392q0-32 32-32t32 32V640Z"/><path d="M188 640V392q0-32 32-32t32 32V640Z"/><path d="M264 640V392q0-32 32-32t32 32V640Z"/><path d="M340 640V392q0-32 32-32t32 32V640Z"/><path d="M416 640V392q0-32 32-32t32 32V640Z"/><path d="M492 640V392q0-32 32-32t32 32V640Z"/><path d="M568 640V392q0-32 32-32t32 32V640Z"/></g></mask><rect x="-10" y="332" width="640" height="300" fill="#c9a27a" mask="url(#holes)"/><rect x="-10" y="326" width="640" height="14" fill="#a57d57"/><path d="M-20 620V560Q80 510 180 556T380 540T640 560V620Z" fill="#1f5c45"/><rect id="night" width="600" height="600" fill="#0c1a3a"/><g id="lit"><g transform="translate(0 0)"><rect width="112" height="52" rx="8" fill="#1666c0"/><rect y="34" width="112" height="7" fill="#ffd23f"/><rect x="10" y="10" width="17" height="18" rx="3" class="w"/><rect x="34" y="10" width="17" height="18" rx="3" class="w"/><rect x="58" y="10" width="17" height="18" rx="3" class="w"/><rect x="82" y="10" width="17" height="18" rx="3" class="w"/><circle cx="24" cy="54" r="8" fill="#14242e"/><circle cx="88" cy="54" r="8" fill="#14242e"/></g></g></g></svg><b id="clock">06:10</b></div>
+  <div><h2>One day on the line</h2><ol id="steps">
+    <li><h3>06:10, Kandy</h3><p>Everybody runs. The train is late. Everybody sits down.</p></li>
+    <li><h3>10:40, the tea hills</h3><p>Green to the left, green to the right, a man with peanuts.</p></li>
+    <li><h3>15:20, nine arches</h3><p>Lean out a little. Not that much.</p></li>
+    <li><h3>18:45, Ella</h3><p>Dark, warm, and somebody is frying something.</p></li>
+  </ol></div>
+</div></div></section>
 
-                <div class="logo">
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Trips</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
 
-                    <a href="index.html">
-                        <b>Travel<Br>&ensp;<font style="color:aqua">Sri Lanka</font></b>
-                    </a>
-
-                </div>
-                <div class="top-nav">
-                    <ul>
-                        <li class="active"><a href="index.html">Home</a></li>
-                        <li><a href="places.html">Where To Go</a></li>
-                        <li><a href="hotels.html">Hotels</a></li>
-                        <li><a href="Events.html">Cultural Festivals</a></li>
-                        <li><a href="news.html">Tousrism News</a></li>
-                        <li><a href="about.html">About Us</a></li>
-                    </ul>
-                </div>
-
-                <div class="clear"></div>
-            </div>
-        </div>
-        <div class="row">
-            <div id="carouselExampleDark" class="carousel carousel-dark slide" data-bs-ride="carousel">
-                <div class="carousel-indicators">
-                    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active"
-                        aria-current="true" aria-label="Slide 1"></button>
-                    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1"
-                        aria-label="Slide 2"></button>
-                    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2"
-                        aria-label="Slide 3"></button>
-                </div>
-                <div class="carousel-inner">
-                    <div class="carousel-item active" data-bs-interval="10000">
-                        <div class="carousel-caption d-none d-md-block" style="top: 50%;">
-                            <h1 style="font-family: Lobster; font-size: 100px">Discover A Different Island</h1>
-                        </div>
-                        <img src="Assets/slide/1.jpg" class="d-block w-100" alt="...">
-
-                    </div>
-                    <div class="carousel-item" data-bs-interval="2000">
-                        <img src="Assets/slide/2.png" class="d-block w-100" alt="..." style="top: 50%;">
-                        <div class="carousel-caption d-none d-md-block">
-                            <h1 style="font-family: Lobster; font-size: 100px"">Discover A Different Island</h1>
-                    </div>
-                </div>
-                <div class=" carousel-item">
-                                <img src="Assets/slide/3.jpg" class="d-block w-100" alt="..." style="top: 50%;">
-                                <div class="carousel-caption d-none d-md-block">
-                                    <h1 style="font-family: Lobster; font-size: 100px"">Discover A Different Island</h1>
-                    </div>
-                </div>
-            </div>
-            <button class=" carousel-control-prev" type="button" data-bs-target="#carouselExampleDark"
-                                        data-bs-slide="prev">
-                                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                                        <span class="visually-hidden">Previous</span>
-                                        </button>
-                                        <button class="carousel-control-next" type="button"
-                                            data-bs-target="#carouselExampleDark" data-bs-slide="next">
-                                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                                            <span class="visually-hidden">Next</span>
-                                        </button>
-                                </div>
-                        </div>
-
-                        <br><br>
-                        <div class="row">
-                            <div class="col"
-                                style="background-color: white;color: #555;font-family: Arial, Helvetica, sans-serif;">
-                                <div class="wrap">
-                                    <h1>Ayubowan !<Br>Welcome to Sri Lanka</h1>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="container">
-                            <div class="row">
-                                <div class="col-6">
-                                    <video width="500" height="320" autoplay muted loop>
-                                        <source src="Assets/Travel%20bg%20vid.mp4" type="video/mp4">
-                                    </video>
-                                </div>
-                                <div class="col-6" style="text-align: center; padding: 30px;">
-                                    <p>Ayubowan and Welcome back to the paradise island of Sri Lanka. As we open our
-                                        doors to the world once
-                                        again ;
-                                        we've pulled out all the stops, ensuring that every precautionary measure has
-                                        been set in place to
-                                        make
-                                        your
-                                        island getaway as safe, secure and serene as possible. In your preparation to
-                                        explore the wild and
-                                        wonderful, we'd like to bring your attention to the 'things you need to know '
-                                        for your safety as
-                                        you
-                                        make
-                                        your way to an amazing time that is So Sri Lanka!</p>
-                                    <span>We are so looking forward to welcome you!</span>
-                                </div>
-                            </div>
-                        </div>
-
-
-                        <br><br>
-
-                        <div class="row">
-                            <div class="col-12" style="height:200px;  background-image: url('Assets/visitarea.jpg');">
-                                <h1 style="color: #555">Places to Visit in Sri lanka</h1>
-                            </div>
-                        </div>
-                        <br>
-                        <div class="container-fluid">
-                            <div class="row">
-                                <div class="col-4">
-                                    <img src="Assets/card2.jpg" class="w-100 shadow-1-strong rounded mb-4"
-                                        alt="Boat on Calm Water" height="200px" />
-
-                                    <img src="Assets/card3.jpg" class="w-100 shadow-1-strong rounded mb-4"
-                                        alt="Wintry Mountain Landscape" height="400px" />
-                                    <img src="Assets/card4.jpg" class="w-100 shadow-1-strong rounded mb-4"
-                                        alt="Wintry Mountain Landscape" height="200px" />
-                                </div>
-
-                                <div class="col-4">
-                                    <img src="Assets/card1.jpg" class="w-100 shadow-1-strong rounded mb-4"
-                                        alt="Mountains in the Clouds" height="600px" />
-
-                                    <img src="Assets/card7.jpg" class="w-100 shadow-1-strong rounded mb-4"
-                                        alt="Boat on Calm Water" height="300px" />
-                                </div>
-
-                                <div class="col-4">
-                                    <img src="Assets/card5.jpg" class="w-100 shadow-1-strong rounded mb-4"
-                                        alt="Waves at Sea" height="400px" />
-
-                                    <img src="Assets/card6.jpg" class="w-100 shadow-1-strong rounded mb-4"
-                                        alt="Yosemite National Park" height="400px" />
-                                </div>
-                                <div class="col-12" style="text-align: center">
-                                    <button class="btn btn-secondary"
-                                        onclick="location.href='places.html'">more</button>
-                                </div>
-                            </div>
-                        </div>
-                        <br><br>
-
-
-
-                        <div class="counter">
-                            <div class="container">
-                                <div class="row">
-                                    <div class="col-4">
-                                        <div class="tourists">
-                                            <p class="counter-count">23000000</p>
-                                            <p class="tourists-p">Tourists Per Year</p>
-                                        </div>
-                                    </div>
-
-                                    <div class="col-4">
-                                        <div class="places">
-                                            <p class="counter-count">1500</p>
-                                            <p class="places-p">Places To Visit</p>
-                                        </div>
-                                    </div>
-
-                                    <div class="col-4">
-                                        <div class="events">
-                                            <p class="counter-count">20</p>
-                                            <p class="events-p">Cultural Events</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <br><br>
-                        <div class="row">
-                            <div class="col-12" style="height:180px;  background-image: url('Assets/culture.jpg');">
-                                <h1 style="color: black; background-color: navajowhite">Events in Sri lanka</h1>
-                            </div>
-                        </div>
-                        <div class="container">
-                            <div class="row">
-                                <div class="col-3" style="text-align: center">
-                                    <div class="card" style="width: 18rem;">
-                                        <img src="Assets/esala_perahara.jpg" class="card-img-top" alt="..."
-                                            style="height: 200px">
-                                        <div class="card-body">
-                                            <h7>Esala Perahra Festival</h7>
-                                            <p class="card-text"></p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-3" style="text-align: center">
-                                    <div class="card" style="width: 18rem;height: auto">
-                                        <img src="Assets/fest1.jpg" class="card-img-top" alt="..."
-                                            style="height: 200px">
-                                        <div class="card-body">
-                                            <p class="card-text">Poson</p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-3" style="text-align: center">
-                                    <div class="card" style="width: 18rem;height: auto">
-                                        <img src="Assets/fest2.jpg" class="card-img-top" alt="..."
-                                            style="height: 200px">
-                                        <div class="card-body">
-                                            <p class="card-text">Vesak</p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-3" style="text-align: center">
-                                    <div class="card" style="width: 18rem;height: auto">
-                                        <img src="Assets/fest3.jpg" class="card-img-top" alt="..."
-                                            style="height: 200px">
-                                        <div class="card-body">
-                                            <p class="card-text">Sinhala & Tamil New Year</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <br>
-                            <div class="row">
-                                <div class="col-12" style="text-align: center">
-                                    <button class="btn btn-secondary"
-                                        onclick="location.href='Events.html'">more</button>
-                                </div>
-                            </div>
-                        </div>
-
-                        <br><br>
-                        <div class="row">
-                            <div class="col-12" style="height:180px;  background-image: url('Assets/news.jpg');">
-                                <h1 style="color: black; background-color: #B8B8B8">Current News in Sri lanka</h1>
-                            </div>
-                        </div>
-                        <div class="container">
-                            <div class="row">
-                                <div class="col-3" style="text-align: center">
-                                    <div class="card" style="width: 18rem; height: 100%">
-                                        <img src="Assets/news/1-1.jpg" class="card-img-top" alt="..."
-                                            style="height: 80%">
-                                        <div class="card-body">
-                                            <p class="card-text">The Joint Press Release by Sri Lanka Embassy in
-                                                Germany, German Travel
-                                                Association- DRV and Sri Lanka Tourism Promotion</p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-3" style="text-align: center">
-                                    <div class="card" style="width: 18rem;height: 100%">
-                                        <img src="Assets/news/2-1.jpg" class="card-img-top" alt="..."
-                                            style="height: 80%">
-                                        <div class="card-body">
-                                            <p class="card-text">TVN Discovery/National Geographic Traveler FAM Tour</p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-3" style="text-align: center">
-                                    <div class="card" style="width: 18rem; height: 100%">
-                                        <img src="Assets/news/3-2.jpg" class="card-img-top" alt="..."
-                                            style="height: 80%">
-                                        <div class="card-body">
-                                            <p class="card-text">Sri Lanka Pavilion at Expo 2020 Dubai Welcomes Queens
-                                                Baton Relay</p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-3" style="text-align: center">
-                                    <div class="card" style="width: 18rem;height: 100%">
-                                        <img src="Assets/news/4-1.jpg" class="card-img-top" alt="..."
-                                            style="height: 80%">
-                                        <div class="card-body">
-                                            <p class="card-text">Sheikh Mohammed bin Rashid of the UAE and H.E.
-                                                President Gotabaya Rajapaksa
-                                                Visit Sri Lanka Pavilion at Expo 2020 Duba</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <br>
-                            <div class="row">
-                                <div class="col-12" style="text-align: center">
-                                    <button class="btn btn-secondary" onclick="location.href='news.html'">more</button>
-                                </div>
-                            </div>
-                        </div>
-                        <br><br>
-                        <footer class="site-footer"
-                            style="background-color: #343a40; padding-top: 0px; padding-bottom: 0px;">
-                            <br>
-                            <div class="row">
-                                <div class="col-2" style="text-align: right">
-                                    <img src="Assets/Favicon.png" style="height: auto; width: 40%">
-                                </div>
-                                <div class="col-6" style="text-align: left">
-                                    <h3 style="font-family: Lobster; font-size: 60px; color: #00B895;">Travel Sri Lanka
-                                    </h3>
-                                </div>
-                                <div class="col-4">
-                                    <div class="row">
-                                        <div class="col-4" style="text-align: left">
-                                            <ul class="footer-links">
-                                                <li><a href="index.html" id="footerlink">Home</a></li>
-                                                <li><a href="places.html" id="footerlink">Where To Go</a></li>
-                                                <li><a href="hotels.html" id="footerlink">Hotels</a></li>
-                                            </ul>
-                                        </div>
-
-                                        <div class="col-4" style="text-align: left">
-                                            <ul class="footer-links">
-                                                <li><a href="Events.html" id="footerlink">Cultural Festivals</a></li>
-                                                <li><a href="news.html" id="footerlink">Tousrism News</a></li>
-                                                <li><a href="about.html" id="footerlink">About Us</a></li>
-                                            </ul>
-                                        </div>
-                                    </div>
-                                    <br>
-                                    <div class="row" style="text-align: right;">
-                                        <img src="Assets/social/facebook.png" id="footericon">
-                                        <img src="Assets/social/whatsapp.png" id="footericon">
-                                        <img src="Assets/social/instagram.png" id="footericon">
-                                        <img src="Assets/social/twitter.png" id="footericon">
-                                        <img src="Assets/social/youtube.png" id="footericon">
-
-                                    </div>
-                                </div>
-
-
-                            </div>
-                            <hr style="color: white">
-                            <div class="row">
-                                <div class="col-12" style="text-align: center">
-                                    <p class="copyright-text" id="footerlink">Copyright &copy; 2022 All Rights Reserved
-                                        by
-                                        <a href="index.html" id="footerlink">Travel Sri Lanka</a>.
-                                    </p>
-                                </div>
-                            </div>
-                        </footer>
-                    </div>
-
-                    <script>
-                        $('.counter-count').each(function () {
-                            $(this).prop('Counter', 0).animate({
-                                Counter: $(this).text()
-                            }, {
-                                duration: 5000,
-                                easing: 'swing',
-                                step: function (now) {
-                                    $(this).text(Math.ceil(now));
-                                }
-                            });
-                        });
-                    </script>
-                    <!--<script id="replace_with_navbar" src="Navigation Bars\footer.js"></script>-->
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">Third class, please</h2><p class="rise">The windows open, the fans turn and people talk to you. First class has cold air and closed glass. We know which one you want.</p><p class="rise">Bring small money for the peanuts.</p></div>
+  <div class="pic2 rise"><img src="img/drums.webp" alt="Dancers and elephants in white at a festival at night" width="825" height="420" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/dusk.webp" alt="A person on a rock under a leaning palm at sunset" width="1000" height="666" loading="lazy"></div>
+  <div><h2 class="rise">Tickets go fast</h2><p class="rise">The hill line sells out a month before. Tell us your day and we stand in the queue for you. We are good at queues.</p><p class="rise"><a class="btn" href="#menu">Choose a trip</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(36vw,576px)"><span style="--i:0">B</span><span style="--i:1">l</span><span style="--i:2">u</span><span style="--i:3">e</span></p><div class="wrap foot"><p>Last stop, everybody out.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your trips</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Ask for dates</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
 </body>
-<!--quick go to top button-->
-<!--</div>-->
-<!--<span id="go_to_top" class="go-to-top"><i class="fa fa-long-arrow-up"></i></span>-->
-<!--</div>-->
-<!--end quick top -->
-
 </html>
